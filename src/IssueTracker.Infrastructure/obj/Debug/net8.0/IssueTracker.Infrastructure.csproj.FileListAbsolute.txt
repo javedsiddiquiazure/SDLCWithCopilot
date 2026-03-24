@@ -1,0 +1,17 @@
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\obj\Debug\net8.0\IssueTracker.Infrastructure.csproj.AssemblyReference.cache
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\obj\Debug\net8.0\IssueTracker.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\obj\Debug\net8.0\IssueTracker.Infrastructure.AssemblyInfoInputs.cache
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\obj\Debug\net8.0\IssueTracker.Infrastructure.AssemblyInfo.cs
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\obj\Debug\net8.0\IssueTracker.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\bin\Debug\net8.0\IssueTracker.Infrastructure.deps.json
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\bin\Debug\net8.0\IssueTracker.Infrastructure.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\bin\Debug\net8.0\IssueTracker.Infrastructure.pdb
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\bin\Debug\net8.0\IssueTracker.Application.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\bin\Debug\net8.0\IssueTracker.Domain.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\bin\Debug\net8.0\IssueTracker.Domain.pdb
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\bin\Debug\net8.0\IssueTracker.Application.pdb
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\obj\Debug\net8.0\IssueTra.CC581761.Up2Date
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\obj\Debug\net8.0\IssueTracker.Infrastructure.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\obj\Debug\net8.0\refint\IssueTracker.Infrastructure.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\obj\Debug\net8.0\IssueTracker.Infrastructure.pdb
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Infrastructure\obj\Debug\net8.0\ref\IssueTracker.Infrastructure.dll

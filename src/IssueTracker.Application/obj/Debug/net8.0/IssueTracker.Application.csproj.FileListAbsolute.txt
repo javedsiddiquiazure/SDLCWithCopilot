@@ -1,0 +1,15 @@
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\bin\Debug\net8.0\IssueTracker.Application.deps.json
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\bin\Debug\net8.0\IssueTracker.Application.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\bin\Debug\net8.0\IssueTracker.Application.pdb
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\bin\Debug\net8.0\IssueTracker.Domain.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\bin\Debug\net8.0\IssueTracker.Domain.pdb
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\obj\Debug\net8.0\IssueTracker.Application.csproj.AssemblyReference.cache
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\obj\Debug\net8.0\IssueTracker.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\obj\Debug\net8.0\IssueTracker.Application.AssemblyInfoInputs.cache
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\obj\Debug\net8.0\IssueTracker.Application.AssemblyInfo.cs
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\obj\Debug\net8.0\IssueTracker.Application.csproj.CoreCompileInputs.cache
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\obj\Debug\net8.0\IssueTra.506C35EE.Up2Date
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\obj\Debug\net8.0\IssueTracker.Application.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\obj\Debug\net8.0\refint\IssueTracker.Application.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\obj\Debug\net8.0\IssueTracker.Application.pdb
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Application\obj\Debug\net8.0\ref\IssueTracker.Application.dll

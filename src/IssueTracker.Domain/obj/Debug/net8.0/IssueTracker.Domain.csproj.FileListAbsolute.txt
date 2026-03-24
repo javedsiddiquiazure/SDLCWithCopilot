@@ -1,0 +1,11 @@
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\bin\Debug\net8.0\IssueTracker.Domain.deps.json
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\bin\Debug\net8.0\IssueTracker.Domain.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\bin\Debug\net8.0\IssueTracker.Domain.pdb
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\obj\Debug\net8.0\IssueTracker.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\obj\Debug\net8.0\IssueTracker.Domain.AssemblyInfoInputs.cache
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\obj\Debug\net8.0\IssueTracker.Domain.AssemblyInfo.cs
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\obj\Debug\net8.0\IssueTracker.Domain.csproj.CoreCompileInputs.cache
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\obj\Debug\net8.0\IssueTracker.Domain.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\obj\Debug\net8.0\refint\IssueTracker.Domain.dll
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\obj\Debug\net8.0\IssueTracker.Domain.pdb
+D:\Projects\SDLCWithCopilot\SDLCWithCopilot\src\IssueTracker.Domain\obj\Debug\net8.0\ref\IssueTracker.Domain.dll
